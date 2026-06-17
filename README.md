@@ -3,6 +3,7 @@
 
 - Create React App.
 - Configured Tailwind CSS
+- 
 
 # Features
 - Login/SignUp 
